@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "smp_currency:platinum_coin"
+    }
+  ],
+  "result": {
+    "item": "smp_currency:gold_coin",
+    "count": 10
+  }
+}

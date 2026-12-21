@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "smp_currency",
+  "version": "${version}",
+  "name": "SMP Currency",
+  "description": "He thong 4 loai tien te SMP: 10 Dong = 1 Bac, 10 Bac = 1 Vang, 10 Vang = 1 Bach kim.",
+  "authors": [
+    "SMP Dev"
+  ],
+  "license": "MIT",
+  "icon": "assets/smp_currency/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.smp.currency.SmpCurrencyMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "itemGroup.smp_currency.coins": "SMP Currency",
+  "item.smp_currency.copper_coin": "Copper Coin",
+  "item.smp_currency.silver_coin": "Silver Coin",
+  "item.smp_currency.gold_coin": "Gold Coin",
+  "item.smp_currency.platinum_coin": "Platinum Coin",
+  "tooltip.smp_currency.copper": "10 Copper = 1 Silver",
+  "tooltip.smp_currency.silver": "10 Silver = 1 Gold | 1 Silver = 10 Copper",
+  "tooltip.smp_currency.gold": "10 Gold = 1 Platinum | 1 Gold = 10 Silver",
+  "tooltip.smp_currency.platinum": "1 Platinum = 10 Gold",
+  "tooltip.smp_currency.value": "Base value: %s Copper",
+  "tooltip.smp_currency.merge_hint": "Shift + Right-click (hold ≥ 10) to merge up",
+  "message.smp_currency.need_ten": "Hold at least 10 coins to merge!",
+  "message.smp_currency.merged": "Merged 10 coins → 1 %s"
+}

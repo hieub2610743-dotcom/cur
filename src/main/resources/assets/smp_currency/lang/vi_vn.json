@@ -1,0 +1,15 @@
+{
+  "itemGroup.smp_currency.coins": "Tiền tệ SMP",
+  "item.smp_currency.copper_coin": "Đồng xu Đồng",
+  "item.smp_currency.silver_coin": "Đồng xu Bạc",
+  "item.smp_currency.gold_coin": "Đồng xu Vàng",
+  "item.smp_currency.platinum_coin": "Đồng xu Bạch kim",
+  "tooltip.smp_currency.copper": "10 Đồng = 1 Bạc",
+  "tooltip.smp_currency.silver": "10 Bạc = 1 Vàng | 1 Bạc = 10 Đồng",
+  "tooltip.smp_currency.gold": "10 Vàng = 1 Bạch kim | 1 Vàng = 10 Bạc",
+  "tooltip.smp_currency.platinum": "1 Bạch kim = 10 Vàng",
+  "tooltip.smp_currency.value": "Giá trị quy đổi: %s Đồng",
+  "tooltip.smp_currency.merge_hint": "Shift + Chuột phải (cầm ≥ 10) để gộp lên cấp",
+  "message.smp_currency.need_ten": "Cần cầm ít nhất 10 đồng trên tay để gộp!",
+  "message.smp_currency.merged": "Đã gộp 10 xu → 1 %s"
+}
